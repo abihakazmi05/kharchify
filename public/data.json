@@ -1,0 +1,515 @@
+{
+  "brand": "Kharchify",
+ "home": {
+    "featuresHeading": "Everything your business needs",
+"featuresSubtitle": "Manage billing, payments, stock and customers in one place.",
+
+"features": [
+  {
+    "icon": "Receipt",
+    "number": "01",
+    "title": "Easy Billing",
+    "description": "Create and manage daily business bills easily."
+  },
+  {
+    "icon": "Wallet",
+    "number": "02",
+    "title": "Payment Tracking",
+    "description": "Keep track of received and pending payments."
+  },
+  {
+    "icon": "Package",
+    "number": "03",
+    "title": "Stock Management",
+    "description": "Manage your stock and daily inventory."
+  },
+  {
+    "icon": "Users",
+    "number": "04",
+    "title": "Buyer Management",
+    "description": "Keep customer details and transactions organised."
+  }
+],
+"stepsHeading": "Get started in three simple steps",
+"stepsSubtitle": "Start managing your mandi business with ease.",
+
+"steps": [
+  {
+    "icon": "Smartphone",
+    "number": "01",
+    "title": "Download the app",
+    "description": "Install Kharchify on your Android phone."
+  },
+  {
+    "icon": "Users",
+    "number": "02",
+    "title": "Add your buyers",
+    "description": "Save your farmer and customer details."
+  },
+  {
+    "icon": "Receipt",
+    "number": "03",
+    "title": "Create your first bill",
+    "description": "Start recording your daily transactions."
+  }
+],
+
+"stepsLink": "Explore all features",
+"faqHeading": "Frequently Asked Questions",
+
+"faqs": [
+  {
+    "q": "Who can use Kharchify?",
+    "a": "Kharchify is designed for vegetable wholesalers, mandi traders and commission agents."
+  },
+  {
+    "q": "Can I manage buyer payments?",
+    "a": "Yes, you can track received payments and outstanding balances."
+  },
+  {
+    "q": "Does Kharchify work offline?",
+    "a": "Yes, you can manage your records without an internet connection."
+  },
+  {
+    "q": "Where can I download the app?",
+    "a": "Visit the Download page to get the Android app."
+  }
+],
+  "tag": "BUILT FOR MANDI TRADERS",
+  "hero": {
+    "title": "Keep your business clear and in order.",
+    "description": "Make bills, track payments and manage stock with one simple app. Know what you sold, what is due and what you have on hand.",
+    "button": "Start your 30-day free trial",
+    "secondaryButton": "How it works",
+    "trustPoints": [
+      "Works offline",
+      "Simple to learn",
+      "Made for Android"
+    ]
+  },
+  "preview": {
+  "salesLabel": "Today's sales",
+  "sales": "₹18,400",
+  "salesNote": "5 bills made",
+  "dueLabel": "Still to collect",
+  "due": "₹4,300",
+  "dueNote": "From 3 buyers",
+  "recentBills": "Recent bills",
+  "bills": [
+    {
+      "initial": "W",
+      "name": "Ramesh Traders",
+      "detail": "Wheat · Today, 10:42",
+      "amount": "₹2,500"
+    },
+    {
+      "initial": "O",
+      "name": "Patel & Sons",
+      "detail": "Onions · Today, 9:18",
+      "amount": "₹1,800"
+    }
+  ],
+  "note": "Records saved on this phone",
+  "caption": "Example app screen"
+}
+},
+    
+"features": {
+  "eyebrow": "APP FEATURES",
+  "title": "Tools for your daily mandi work",
+  "subtitle": "Find tools for billing, payments, stock and accounts. Each feature shows whether it is available, partly available or planned.",
+  "stats": [
+    { "label": "Available", "value": 72 },
+    { "label": "Partly available", "value": 22 },
+    { "label": "Future Planned", "value": 6 }
+  ],
+  "categories": [
+    {
+      "name": "Billing",
+      "items": [
+        { "number": 1, "status": "Available", "title": "Several items on one bill" },
+        { "number": 2, "status": "Available", "title": "Checkbox and editable rate for each commission on every bill" },
+        { "number": 3, "status": "Available", "title": "Default rates for each party and each item" },
+        { "number": 4, "status": "Available", "title": "Market cess, hamali, freight, weighing, bardan, and discount as separate charges" },
+        { "number": 5, "status": "Available", "title": "Optional GST on commission, plus rounding" },
+        { "number": 6, "status": "Available", "title": "Bill printing and sharing a PDF bill on WhatsApp" }
+      ]
+    },
+    {
+      "name": "Stock",
+      "items": [
+        { "number": 7, "status": "Available", "title": "Lot or batch tracking, with each truck kept separately" },
+        { "number": 8, "status": "Available", "title": "Wastage and weight loss (shrinkage) entries" },
+        { "number": 9, "status": "Available", "title": "Low-stock alerts" },
+        { "number": 10, "status": "Available", "title": "Stock value at average cost or at the latest price" },
+        { "number": 30, "status": "Available", "title": "Barcode or QR code on lots" },
+        { "number": 39, "status": "Available", "title": "Grade or quality for each lot (A, B, C)" },
+        { "number": 40, "status": "Available", "title": "Gross, tare, and net weight per bag" },
+        { "number": 44, "status": "Available", "title": "Several godowns and stock transfers" },
+        { "number": 45, "status": "Available", "title": "Cold storage tracking, rent per bag per month" },
+        { "number": 46, "status": "Available", "title": "Stock ageing" },
+        { "number": 47, "status": "Available", "title": "Empty bag (bardan) stock" }
+      ]
+    },
+    {
+      "name": "Money",
+      "items": [
+        { "number": 11, "status": "Available", "title": "A cleared cheque goes into the party's ledger automatically" },
+        { "number": 12, "status": "Available", "title": "A bounced cheque reverses the payment and can add a bounce charge" },
+        { "number": 13, "status": "Available", "title": "Reminders for post-dated cheques" },
+        { "number": 14, "status": "Available", "title": "Cash book and bank book" },
+        { "number": 15, "status": "Available", "title": "Payment and receipt entries, including part payments" },
+        { "number": 16, "status": "Available", "title": "Party statements shared as a PDF" },
+        { "number": 42, "status": "Available", "title": "Advance payments to farmers" },
+        { "number": 43, "status": "Available", "title": "Interest on overdue amounts" },
+        { "number": 48, "status": "Partly available", "title": "Bank reconciliation", "description": "A reconciliation screen is in the app; statement file import is not." },
+        { "number": 49, "status": "Available", "title": "Daily cash tally" },
+        { "number": 50, "status": "Available", "title": "UPI and online payment entries" },
+        { "number": 51, "status": "Available", "title": "Loans given and taken" },
+        { "number": 52, "status": "Available", "title": "Staff salary and daily wage (majuri) register" }
+      ]
+    },
+    {
+      "name": "Parties",
+      "items": [
+        { "number": 17, "status": "Available", "title": "Party types: farmer, supplier, customer, and commission agent" },
+        { "number": 18, "status": "Available", "title": "Credit limits and outstanding alerts" },
+        { "number": 19, "status": "Available", "title": "Opening balances" }
+      ]
+    },
+    {
+      "name": "Reports",
+      "items": [
+        { "number": 20, "status": "Available", "title": "Daily, monthly, and date-range reports" },
+        { "number": 21, "status": "Available", "title": "Summary of commissions and other charges" },
+        { "number": 22, "status": "Available", "title": "Cheque report by status" },
+        { "number": 23, "status": "Available", "title": "Expense report, with general categories" },
+        { "number": 24, "status": "Available", "title": "Export to PDF and Excel" },
+        { "number": 53, "status": "Partly available", "title": "Profit for each party and each item", "description": "Sale profit and reports are available; a dedicated party/item profit pivot is basic." },
+        { "number": 54, "status": "Partly available", "title": "Top buyers and top suppliers report", "description": "Can be built from date-range sales and purchase reports." },
+        { "number": 55, "status": "Available", "title": "Year-end closing and carrying balances forward" },
+        { "number": 56, "status": "Partly available", "title": "Dashboard with charts of sales, profit, and dues", "description": "Home dashboard shows today's figures and alerts. Rich charts are limited." }
+      ]
+    },
+    {
+      "name": "App",
+      "items": [
+        { "number": 25, "status": "Available", "title": "Gujarati and English languages" },
+        { "number": 26, "status": "Available", "title": "PIN or fingerprint lock" },
+        { "number": 27, "status": "Partly available", "title": "Logins for several users, with owner and staff roles", "description": "Users and roles screen is in the app; server-side staff accounts need your API running." },
+        { "number": 28, "status": "Partly available", "title": "Manual, automatic, and Google Drive backup, plus restore", "description": "Encrypted and daily on-phone backups and share-to-Drive work. Automatic Drive API sync needs your Google account setup." },
+        { "number": 31, "status": "Available", "title": "Dark mode and large text" },
+        { "number": 32, "status": "Partly available", "title": "SMS or WhatsApp payment reminders", "description": "WhatsApp share with a filled message works. Automatic SMS needs a gateway." },
+        { "number": 35, "status": "Available", "title": "Audit log of who changed which entry" },
+        { "number": 59, "status": "Partly available", "title": "Voice entry in Gujarati (Groq + Gemini)", "description": "In-app screen and server proxy exist. Live transcription needs GROQ_API_KEY and GEMINI_API_KEY on your server." },
+        { "number": 60, "status": "Available", "title": "Photos of bills and cheques attached to entries" },
+        { "number": 61, "status": "Available", "title": "Search across all entries" },
+        { "number": 62, "status": "Available", "title": "Recycle bin for deleted entries" },
+        { "number": 80, "status": "Available", "title": "Demo mode with sample data", "description": "Try Demo on the login screen uses a separate database, is resettable, and never mixes with real books." },
+        { "number": 81, "status": "Partly available", "title": "Tutorial for first-time users", "description": "Onboarding covers language, firm, and PIN. A longer walkthrough can be added later." },
+        { "number": 98, "status": "Available", "title": "Cheque photos (camera or gallery, front and back, optional save to gallery)" },
+        { "number": 99, "status": "Available", "title": "Photos, PDFs, and videos on purchases, sales, salary, expenses, and more" }
+      ]
+    },
+    {
+      "name": "Platform",
+      "items": [
+        { "number": 29, "status": "Partly available", "title": "Sync across several phones through the cloud", "description": "Backup and restore can move books to a new phone. Live multi-device conflict sync needs your server online." },
+        { "number": 58, "status": "Partly available", "title": "Web or desktop version showing the same data", "description": "This website covers download, docs, and admin — not a full books UI." },
+        { "number": 63, "status": "Available", "title": "One-time license keys, login after reinstall, plan from the server" },
+        { "number": 64, "status": "Available", "title": "Node.js API in front of Postgres; the app never talks to the database directly" },
+        { "number": 65, "status": "Available", "title": "One website: landing, pricing, checkout, customer login, admin panel" },
+        { "number": 66, "status": "Partly available", "title": "Razorpay checkout, plan activation, GST invoices", "description": "Server stubs and webhook signature check are ready. Live charges need your Razorpay keys." },
+        { "number": 67, "status": "Available", "title": "Your own domain plus remote config so a URL change does not break old apps" }
+      ]
+    },
+    {
+      "name": "Trading",
+      "items": [
+        { "number": 33, "status": "Available", "title": "Daily mandi rate entry and price trends" },
+        { "number": 34, "status": "Available", "title": "Truck and vehicle details on purchases" },
+        { "number": 36, "status": "Available", "title": "Commission agent (adat) mode" },
+        { "number": 37, "status": "Available", "title": "Patti or settlement slip for the farmer" },
+        { "number": 38, "status": "Partly available", "title": "Auction or lot-wise sale", "description": "Lot-wise sales with buyer and rate are supported. A live auction clock UI is not included." },
+        { "number": 41, "status": "Available", "title": "Returns from customers and to suppliers" }
+      ]
+    },
+    {
+      "name": "GST",
+      "items": [
+        { "number": 57, "status": "Available", "title": "GST-ready report to give to your CA" },
+        { "number": 100, "status": "Available", "title": "GSTR-1 and GSTR-3B download after picking From and To dates, plus GST settings", "description": "Excel, JSON, and PDF with a CA disclaimer. Verify with a Chartered Accountant before filing." }
+      ]
+    },
+    {
+      "name": "Selling",
+      "items": [
+        { "number": 68, "status": "Partly available", "title": "Free trial, then an upgrade screen", "description": "15-day trial and license/login screens exist. Pricing is configured by you." },
+        { "number": 69, "status": "Available", "title": "Plan levels: Basic, Pro, and Business" },
+        { "number": 70, "status": "Partly available", "title": "Referral codes and discount coupons", "description": "Database tables exist; a full reseller/coupon UI is basic." },
+        { "number": 71, "status": "Planned", "title": "Reseller or dealer panel", "description": "Tables exist; the dealer portal is not a full product yet." },
+        { "number": 72, "status": "Available", "title": "Forced update when the app is older than the minimum version" },
+        { "number": 73, "status": "Available", "title": "In-app announcements and notices" },
+        { "number": 74, "status": "Available", "title": "WhatsApp support button with the customer ID filled in" },
+        { "number": 75, "status": "Planned", "title": "Crash reporting", "description": "Hook a Firebase Crashlytics or Sentry key in a later release build." },
+        { "number": 82, "status": "Planned", "title": "Optional Razorpay subscriptions and auto-renew", "description": "Needs your Razorpay account." },
+        { "number": 83, "status": "Partly available", "title": "Admin dashboard: customers, expiring plans, revenue, feature use", "description": "Admin summary and license-key tools are in /admin. Revenue charts need live payments." }
+      ]
+    },
+    {
+      "name": "Legal",
+      "items": [
+        { "number": 76, "status": "Available", "title": "Privacy policy and terms of use" },
+        { "number": 77, "status": "Partly available", "title": "Keep data for 90 days after a plan expires", "description": "DATA_RETENTION_DAYS is in config; automatic purge is not scheduled yet." },
+        { "number": 78, "status": "Partly available", "title": "Customer data export on request", "description": "The app can export and back up books. A server-side export-on-request button is not finished." }
+      ]
+    },
+    {
+      "name": "Launch",
+      "items": [
+        { "number": 79, "status": "Planned", "title": "Play Store listing in Gujarati and English", "description": "Needs your Play developer account, screenshots, and a listing you approve." }
+      ]
+    },
+    {
+      "name": "Quality",
+      "items": [
+        { "number": 84, "status": "Available", "title": "Automatic tests for calculations" },
+        { "number": 85, "status": "Available", "title": "Database migrations so upgrades do not lose entries" },
+        { "number": 86, "status": "Planned", "title": "Conflict handling for sync when two phones edit offline", "description": "Live sync conflicts are not implemented." },
+        { "number": 87, "status": "Available", "title": "Server security: rate limits, input checks, JWT, SQL injection protection" },
+        { "number": 88, "status": "Planned", "title": "Daily Postgres backups that are tested by restoring them", "description": "You should schedule pg_dump on the machine that hosts resto_db." },
+        { "number": 89, "status": "Partly available", "title": "Monitoring: uptime alerts and error logs", "description": "Optional SENTRY_DSN is supported. Uptime checks are yours to add." },
+        { "number": 90, "status": "Partly available", "title": "Separate test and live setups", "description": "Use a second .env / database for testing. Nothing here writes to public." },
+        { "number": 91, "status": "Partly available", "title": "Automatic builds (CI/CD)", "description": "A GitHub Actions workflow can be added; this repo is ready to host one." },
+        { "number": 92, "status": "Available", "title": "Version control with release notes" },
+        { "number": 93, "status": "Available", "title": "Developer documentation" },
+        { "number": 94, "status": "Partly available", "title": "Performance with large books (paging, indexes, search)", "description": "Indexes and list screens exist; very large books should still be tested with real data." },
+        { "number": 95, "status": "Available", "title": "Indian date and rupee formats, Asia/Kolkata timezone" },
+        { "number": 96, "status": "Available", "title": "Bill and receipt numbering that never repeats, per financial year" },
+        { "number": 97, "status": "Available", "title": "Saved bills can be cancelled but not silently edited; audit log records changes" }
+      ]
+    }
+  ]
+},
+
+ 
+"pricing": {
+  "eyebrow": "PLANS & PRICING",
+  "title": "The right plan for your business",
+  "subtitle": "Simple and transparent pricing for mandi traders. Choose monthly or annual access and keep your business records under your control.",
+
+  "billing": {
+    "monthly": "Monthly",
+    "yearly": "Yearly "
+  },
+
+  "plans": [
+    {
+      "name": "Starter Trial",
+      "monthly": 0,
+      "yearly": 0,
+      "note": "Explore all features free for 30 days",
+      "points": [
+        "Access to all app features",
+        "Create and print business bills",
+        "Practice with sample entries",
+        "Manage farmer and buyer records",
+        "Offline Bluetooth receipt printing",
+        "Your records stay accessible"
+      ],
+      "cta": "Start Free Trial",
+      "popular": false
+    },
+    {
+      "name": "Professional",
+      "monthly": 349.30,
+      "yearly": 3499.30,
+      "note": "Ideal for independent mandi traders",
+      "points": [
+        "Unlimited billing and transactions",
+        "GST reports with Excel/JSON export",
+        "Cheque and pending payment tracking",
+        "Automatic encrypted database backup",
+        "Online record synchronisation",
+        "Phone and remote assistance"
+      ],
+      "cta": "Choose Professional",
+      "popular": true
+    },
+    {
+      "name": "Business",
+      "monthly": 699.30,
+      "yearly": 6999.30,
+      "note": "For growing teams and businesses",
+      "points": [
+        "Shared gate, weighbridge and office records",
+        "Crate and bardana account management",
+        "Access controls for multiple staff members",
+        "Flexible commission calculations",
+        "Extended cloud backup history",
+        "CA and tax filing assistance"
+      ],
+      "cta": "Choose Business",
+      "popular": false
+    },
+    {
+      "name": "Enterprise",
+      "monthly": 1749.30,
+      "yearly": 17499.30,
+      "note": "For large traders and multi-branch operations",
+      "points": [
+        "Unlimited users and business branches",
+        "Custom weighbridge connectivity",
+        "Dedicated database environment",
+        "Personal account management",
+        "Custom billing rules and calculations",
+        "Round-the-clock priority assistance"
+      ],
+      "cta": "Contact Sales",
+      "popular": false
+    }
+  ],
+
+  "guarantee": {
+    "icon": "🛡️",
+    "title": "Your Business Records Always Stay Yours",
+    "text": "Your business history matters. Even when your trial or subscription ends, your saved records will not be deleted. The app switches to read-only access, so you can still review old bills, check customer balances and export your reports whenever needed."
+  },
+
+  "table": {
+    "title": "Compare Plans & Features",
+    "head": [
+      "Features",
+      "Starter",
+      "Professional",
+      "Business",
+      "Enterprise"
+    ],
+    "rows": [
+      ["Android Devices", "1", "1", "Up to 3", "Unlimited"],
+      ["Offline Billing", "✓", "✓", "✓", "✓"],
+      ["Bluetooth Bill Printing", "✓", "✓", "✓", "✓"],
+      ["Farmer & Buyer Records", "✓", "✓", "✓", "✓"],
+      ["GST Reports", "Demo", "Full Export", "Full Export", "Full Export"],
+      ["Crate & Bardana Records", "Basic", "Standard", "Advanced", "Multi-Yard"],
+      ["Cheque Tracking", "—", "✓", "✓", "✓"],
+      ["Multi-User Sync", "—", "—", "✓", "✓"],
+      ["Cloud Backup", "—", "Daily", "Real-time", "Dedicated"],
+      ["Data Access After Expiry", "Read-only", "Read-only", "Read-only", "Read-only"],
+      ["Customer Support", "Community", "Phone Support", "Priority Desk", "Dedicated Support"]
+    ]
+  },
+
+  "faqHeading": "Plans, Payments & Licensing",
+  "faqs": [
+    {
+      "q": "Can I move my account to another phone?",
+      "a": "Yes. If your phone is lost or damaged, contact our support team to release your device licence. You can then activate it on a new Android phone and restore available backups."
+    },
+    {
+      "q": "Which payment options can I use?",
+      "a": "You can pay using UPI apps, debit or credit cards and NetBanking. Business and Enterprise customers can also enquire about bank transfers. Applicable GST invoices are provided."
+    },
+    {
+      "q": "Are longer subscription plans available?",
+      "a": "Yes. Special pricing may be available for two-year and three-year subscriptions. Contact our sales team for details."
+    }
+  ]
+},
+
+  "help": {
+    "eyebrow": "HELP CENTER",
+    "title": "Documentation",
+    "subtitle": "Guides to help you set up and use Kharchify.",
+    "groups": [
+      {
+        "name": "Getting started",
+        "articles": [
+          {
+            "id": "overview",
+            "title": "What is Kharchify?",
+            "intro": "Kharchify is an Android app that helps mandi traders manage bills, payments and stock in one place.",
+            "sections": [
+              { "id": "who", "heading": "Who is it for?", "text": "Vegetable wholesalers, commission agents and traders who handle many buyers and bills every day." },
+              { "id": "what", "heading": "What can it do?", "text": "Make bills, track payments received and pending, and keep stock records. It works offline and syncs when you are online." }
+            ]
+          },
+          {
+            "id": "setup",
+            "title": "First-time setup",
+            "intro": "Setting up takes only a few minutes.",
+            "sections": [
+              { "id": "install", "heading": "Install the app", "text": "Download the APK from the Download page and open it on your Android phone." },
+              { "id": "business", "heading": "Add your business", "text": "Enter your business name, then add the buyers you trade with." }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Daily work",
+        "articles": [
+          {
+            "id": "bills",
+            "title": "Making a bill",
+            "intro": "A bill is made from items, their weight and their rate.",
+            "sections": [
+              { "id": "add-item", "heading": "Add an item", "text": "Choose the item, enter the weight and rate. The total is worked out for you." },
+              { "id": "share", "heading": "Print and share", "text": "Save the bill as a PDF and share it with your buyer." }
+            ]
+          },
+          {
+            "id": "payments",
+            "title": "Tracking payments",
+            "intro": "See what you have received and what is still due.",
+            "sections": [
+              { "id": "record", "heading": "Record a payment", "text": "Open a buyer and add the amount received. The balance updates at once." }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Mobile and offline",
+        "articles": [
+          {
+            "id": "offline",
+            "title": "Working offline",
+            "intro": "You can keep working without internet.",
+            "sections": [
+              { "id": "sync", "heading": "How sync works", "text": "Records stay on your phone. When you are back online, they are backed up automatically." }
+            ]
+          }
+        ]
+      }
+    ]
+    },
+  "download": {
+    "eyebrow": "ANDROID APP",
+    "title": "Download Kharchify",
+    "subtitle": "Get the app on your Android phone. Follow the steps below to get started.",
+    "button": "Download APK",
+    "version": "Version 1.0",
+    "scanTitle": "Scan with your phone camera",
+    "scanText": "Open your phone camera, point it at the QR code and tap the link to download.",
+    "needs": [
+      "Android phone (version 8 or higher)",
+      "About 100 MB of free space",
+      "Internet for the first download only",
+      "Works offline after setup"
+    ],
+    "stepsTitle": "How to install on Android",
+    "steps": [
+      { "title": "Download the file", "text": "Tap the Download button or scan the QR code on your phone." },
+      { "title": "Allow installation", "text": "If your phone asks, allow installs from your browser or Files app." },
+      { "title": "Open and sign in", "text": "Open Kharchify, add your business and make your first bill." }
+    ]
+  },
+  "account": {
+    "eyebrow": "YOUR ACCOUNT",
+    "title": "Sign in to your account",
+    "subtitle": "Sign in to manage your plan and cloud backups.",
+    "emailLabel": "Registered email",
+    "passwordLabel": "Password",
+    "button": "Sign in",
+    "demoNote": "This is a demo form. No real sign-in happens here."
+  }
+}
